@@ -1,6 +1,6 @@
 # Fernando Muñoz Rivadeneira | Professional CV & Portfolio
 
-** Project & Program Manager | Data Analyst | Technology & Operations Leader**
+** Project & Program Manager | Data Analyst | Technology & Operations Leader **
 
 [![Live CV](https://img.shields.io/badge/Live_CV-Open-1F6FEB?style=flat&logo=googlechrome)](https://fmunoz333.github.io/fernando-munoz-cv/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/fmunoz333)
